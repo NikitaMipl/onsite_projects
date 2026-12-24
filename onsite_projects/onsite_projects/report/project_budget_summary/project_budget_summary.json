@@ -1,0 +1,23 @@
+{
+ "doctype": "Report",
+ "name": "Project Budget Summary",
+ "report_name": "Project Budget Summary",
+ "module": "Onsite Projects",
+ "ref_doctype": "Project Budget",
+ "report_type": "Script Report",
+ "is_standard": "Yes",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Projects Manager"
+  },
+  {
+   "role": "Projects User"
+  }
+ ],
+ "creation": "2026-12-24 12:00:00",
+ "modified": "2026-12-24 12:00:00",
+ "owner": "Administrator"
+}

@@ -1,0 +1,4 @@
+def get_data(data):
+    data.setdefault("transactions", []).append(
+        {"label": "Site", "items": ["Project Budget", "Site Expense"]})
+    return data
