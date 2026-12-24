@@ -275,3 +275,11 @@ doc_events = {
     "Material Request": {"before_validate": "onsite_projects.setup.install.set_row_project"},
     "Stock Entry": {"before_validate": "onsite_projects.setup.install.set_row_project"},
 }
+
+# v16-apps-screen
+add_to_apps_screen = [{
+    "name": "onsite_projects",
+    "logo": "/assets/onsite_projects/logo.svg",
+    "title": "Onsite Projects",
+    "route": "/desk/project",
+}]
